@@ -22,4 +22,6 @@ For the ‘Towed’ offense group:
 3. Freq: 49, March 14th 2017
    * Blizzard
 
+As we can observe, blizzards present opportunities for different crimes to occur sporadically. The Boston Police Department (BPD) should focus efforts investigating what effects of blizzards cause different types of robberies. 
+
 Since Blizzards are the most common cause for radical spikes in crime rates, possibly because of side-effects of blizzards, such as outages, we can predict that the 'Event' attribute in the dataset (denoting four levels: None, Snow, Rain, or Both) and possibly the 'Snowfall' variable are good predictors for the frequency of crime.
