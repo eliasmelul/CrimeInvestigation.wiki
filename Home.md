@@ -16,3 +16,5 @@
 [7. Exploratory Data Analysis: More on Weather and Offense Groups](https://github.com/eliasmelul/CrimeInvestigation/wiki/7.-Exploratory-Data-Analysis:-More-on-Weather-and-Offense-Groups)
 
 [8. Modeling: Linear Regression](https://github.com/eliasmelul/CrimeInvestigation/wiki/8.-Modeling:-Linear-Regression)
+
+[9. Modeling: Exponential Smoothing (Holt Winters)](https://github.com/eliasmelul/CrimeInvestigation/wiki/9.-Modeling:-Exponential-Smoothing-(Holt-Winters))
